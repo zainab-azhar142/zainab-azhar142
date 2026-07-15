@@ -23,8 +23,6 @@
 🎯 2026 Goals
 
 ☑ AI Portfolio
-☑ Research Paper
-☑ Fully Funded Scholarship
 ☑ AI Engineer
 
 ━━━━━━━━━━━━━━━━━━━━━━
